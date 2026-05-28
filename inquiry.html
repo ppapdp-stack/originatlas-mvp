@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OriginAtlas - Inquiry</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo"><a href="index.html">OriginAtlas</a></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="company.html">Company Profile</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+    <section class="form-card">
+      <p class="eyebrow">Inquiry / RFQ</p>
+      <h1>Connect with Korean Industrial Partners</h1>
+      <p class="sub">
+        Submit your product, sourcing, or partnership request through OriginAtlas.
+      </p>
+
+      <form class="form-grid" onsubmit="submitForm(event)">
+        <div>
+          <label>Your Name</label>
+          <input type="text" placeholder="Enter your name" required />
+        </div>
+        <div>
+          <label>Company Name</label>
+          <input type="text" placeholder="Enter your company name" required />
+        </div>
+        <div>
+          <label>Email</label>
+          <input type="email" placeholder="Enter your email" required />
+        </div>
+        <div>
+          <label>Country</label>
+          <input type="text" placeholder="Enter your country" required />
+        </div>
+        <div>
+          <label>Inquiry Type</label>
+          <select required>
+            <option value="">Select inquiry type</option>
+            <option>OEM / ODM Request</option>
+            <option>Supplier Discovery</option>
+            <option>Industrial Partnership</option>
+            <option>Export / Distribution</option>
+          </select>
+        </div>
+        <div>
+          <label>Target Industry</label>
+          <select required>
+            <option value="">Select target industry</option>
+            <option>Medical Device</option>
+            <option>Cosmetics OEM</option>
+            <option>Robotics</option>
+            <option>Construction Materials</option>
+            <option>Plastic Injection</option>
+            <option>Industrial Components</option>
+          </select>
+        </div>
+        <div class="full">
+          <label>Requested Product / Spec</label>
+          <input type="text" placeholder="Example: disposable medical accessory, MOQ 5,000 units" />
+        </div>
+        <div class="full">
+          <label>Request Details</label>
+          <textarea placeholder="Describe your sourcing request, desired capability, target product, or partnership details." required></textarea>
+        </div>
+        <div class="full">
+          <button class="primary-btn" type="submit">Submit Inquiry</button>
+        </div>
+      </form>
+
+      <div id="successBox" class="success-box">
+        Inquiry submitted successfully. This is a demo v0.1 flow for presentation.
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function submitForm(event) {
+      event.preventDefault();
+      document.getElementById("successBox").style.display = "block";
+      window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>

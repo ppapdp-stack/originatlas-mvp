@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OriginAtlas - Discover Korean Industrial Partners</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">OriginAtlas</div>
+    <nav>
+      <a href="#">About</a>
+      <a href="#">Industries</a>
+      <a href="inquiry.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Industrial Discovery Platform</p>
+      <h1>Discover Korean Industrial Partners</h1>
+      <p class="sub">
+        Search manufacturers, suppliers, and industrial partners in Korea.
+      </p>
+
+      <div class="search-box">
+        <input id="searchInput" type="text" placeholder="Search by keyword, industry, or product (e.g. medical device, cosmetics OEM)" />
+        <button onclick="searchCompanies()">Search</button>
+      </div>
+
+      <div class="tags">
+        <button onclick="quickSearch('Medical Device')">Medical Device</button>
+        <button onclick="quickSearch('Cosmetics OEM')">Cosmetics OEM</button>
+        <button onclick="quickSearch('Robotics')">Robotics</button>
+        <button onclick="quickSearch('Construction Materials')">Construction</button>
+        <button onclick="quickSearch('Plastic Injection')">Plastic Injection</button>
+        <button onclick="quickSearch('Industrial Components')">Components</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Search Results</h2>
+      <p>Sample v0.1 screen for demonstration</p>
+    </div>
+    <div id="results" class="results-grid"></div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3>Search & Discovery</h3>
+        <p>Find Korean manufacturers and industrial partners by industry, product, and capability.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Partner Profile</h3>
+        <p>Review company overview, export capability, certifications, and core product areas.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Inquiry Flow</h3>
+        <p>Send structured inquiries through the platform instead of relying on scattered search results.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>OriginAtlas MVP v0.1 · Public data + private database based industrial partner discovery concept</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
